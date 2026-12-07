@@ -1,0 +1,192 @@
+:root,
+[data-bs-theme="light"] {
+  --ss-bg: #ffffff;
+  --ss-card-bg: #ffffff;
+  --ss-surface: #f6f5f2;
+  --ss-surface-alt: #efede8;
+  --ss-nav-bg: rgba(255, 255, 255, 0.86);
+  --ss-ink: #111317;
+  --ss-muted: #666b75;
+  --ss-border: #e6e4df;
+  --ss-shadow: 0 12px 32px rgba(17, 19, 23, 0.06);
+}
+
+[data-bs-theme="dark"] {
+  --ss-bg: #0c0d10;
+  --ss-card-bg: #14161b;
+  --ss-surface: #13151a;
+  --ss-surface-alt: #1b1e26;
+  --ss-nav-bg: rgba(12, 13, 16, 0.86);
+  --ss-ink: #f4f4f6;
+  --ss-muted: #9ca3af;
+  --ss-border: #232732;
+  --ss-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+  --bs-body-bg: #0c0d10;
+  --bs-body-color: #f4f4f6;
+  --bs-border-color: #232732;
+  --bs-card-bg: #14161b;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--ss-ink);
+  background-color: var(--ss-bg);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: "Plus Jakarta Sans", "Inter", -apple-system, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.price-text {
+  font-variant-numeric: tabular-nums;
+}
+
+.glass-navbar {
+  background-color: var(--ss-nav-bg) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--ss-border);
+}
+
+.minimal-hero {
+  background-color: var(--ss-surface);
+  border-bottom: 1px solid var(--ss-border);
+}
+
+.hero-frame {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--ss-shadow);
+  border: 1px solid var(--ss-border);
+}
+
+.category-pill-card {
+  background-color: var(--ss-card-bg);
+  border: 1px solid var(--ss-border);
+  border-radius: 14px;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.category-pill-card:hover {
+  border-color: var(--ss-ink);
+  transform: translateY(-2px);
+  box-shadow: var(--ss-shadow);
+}
+
+.btn-dark {
+  background-color: #111317;
+  border-color: #111317;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.btn-dark:hover {
+  background-color: #262a33;
+  border-color: #262a33;
+  color: #ffffff;
+}
+
+[data-bs-theme="dark"] .btn-dark {
+  background-color: #f4f4f6;
+  border-color: #f4f4f6;
+  color: #111317;
+}
+
+[data-bs-theme="dark"] .btn-dark:hover {
+  background-color: #e2e4e9;
+  border-color: #e2e4e9;
+  color: #111317;
+}
+
+[data-bs-theme="dark"] .btn-outline-dark {
+  color: #f4f4f6;
+  border-color: #3a404e;
+}
+
+[data-bs-theme="dark"] .btn-outline-dark:hover {
+  background-color: #f4f4f6;
+  border-color: #f4f4f6;
+  color: #111317;
+}
+
+[data-bs-theme="dark"] .bg-white {
+  background-color: var(--ss-card-bg) !important;
+}
+
+[data-bs-theme="dark"] .bg-light {
+  background-color: var(--ss-surface) !important;
+}
+
+[data-bs-theme="dark"] .text-dark {
+  color: var(--ss-ink) !important;
+}
+
+[data-bs-theme="dark"] .bg-dark.badge {
+  background-color: #f4f4f6 !important;
+  color: #111317 !important;
+}
+
+.product-card {
+  border: 1px solid var(--ss-border) !important;
+  border-radius: 16px !important;
+  background-color: var(--ss-card-bg);
+  transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.product-card:hover {
+  border-color: rgba(107, 114, 128, 0.55) !important;
+  transform: translateY(-3px);
+  box-shadow: var(--ss-shadow);
+}
+
+.product-img-wrap {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--ss-surface-alt);
+}
+
+.product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.04);
+}
+
+.tracking-step {
+  position: relative;
+  text-align: center;
+  flex: 1;
+}
+
+.tracking-dot {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.form-control, .form-select {
+  border-radius: 10px;
+  border-color: var(--ss-border);
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--ss-ink);
+  box-shadow: 0 0 0 0.2rem rgba(17, 19, 23, 0.08);
+}
+
+[data-bs-theme="dark"] .form-control:focus,
+[data-bs-theme="dark"] .form-select:focus {
+  box-shadow: 0 0 0 0.2rem rgba(244, 244, 246, 0.12);
+}
